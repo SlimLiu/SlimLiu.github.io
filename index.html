@@ -81,7 +81,7 @@ layout: null
             <span class="i18n-en">Education</span>
           </a>
           <a href="{{ '/blog/' | relative_url }}">Blog</a>
-          <a href="projects/cs180/">CS180</a>
+          <!-- Hidden without deleting files: <a href="projects/cs180/">CS180</a> -->
           <button class="language-toggle" type="button" aria-label="切换到中文">
             <span class="i18n-zh" aria-hidden="true">EN</span>
             <span class="i18n-en" aria-hidden="true">中</span>
@@ -176,13 +176,14 @@ layout: null
         <section class="intro" id="about" aria-label="About">
           <p class="i18n-zh">
             我是刘盎希，<a href="https://www.xjtu.edu.cn/" target="_blank" rel="noreferrer">西安交通大学</a>钱学森学院 2023 级人工智能专业本科生。
-            2025 年秋季曾赴加州大学伯克利分校交流；2026 年春季在北京大学生命科学联合中心（CLS）朱露莎老师课题组担任研究助理。
+            2025 年秋季曾赴加州大学伯克利分校交流；2026 年春季在北京大学生命科学联合中心（CLS）<a href="https://www.lushazhu.com/" target="_blank" rel="noreferrer">朱露莎老师</a>课题组担任研究助理。
           </p>
           <p class="i18n-en">
             I am Angxi Liu, an undergraduate student in Artificial Intelligence at
             <a href="https://en.xjtu.edu.cn/" target="_blank" rel="noreferrer">Xi’an Jiaotong University</a>’s
             Qian Xuesen Honors College. I spent Fall 2025 as an exchange student at
-            UC Berkeley and Spring 2026 as a research assistant in Prof. Lusha Zhu’s
+            UC Berkeley and Spring 2026 as a research assistant in
+            <a href="https://www.lushazhu.com/" target="_blank" rel="noreferrer">Prof. Lusha Zhu</a>’s
             group at the Center for Life Sciences (CLS), Peking University.
           </p>
 
@@ -227,8 +228,8 @@ layout: null
             <li>
               <time datetime="2026-05">2026.05</time>
               <p>
-                <span class="i18n-zh">完成在北京大学 CLS 朱露莎老师课题组的研究助理工作，围绕多智能体决策、具身智能与博弈论开展研究。</span>
-                <span class="i18n-en">Completed a research assistantship in Prof. Lusha Zhu’s group at PKU CLS, working on multi-agent decision-making, embodied intelligence, and game theory.</span>
+                <span class="i18n-zh">完成在北京大学 CLS <a href="https://www.lushazhu.com/" target="_blank" rel="noreferrer">朱露莎老师</a>课题组的研究助理工作，围绕多智能体决策、具身智能与博弈论开展研究。</span>
+                <span class="i18n-en">Completed a research assistantship in <a href="https://www.lushazhu.com/" target="_blank" rel="noreferrer">Prof. Lusha Zhu</a>’s group at PKU CLS, working on multi-agent decision-making, embodied intelligence, and game theory.</span>
               </p>
             </li>
             <li>
@@ -241,8 +242,8 @@ layout: null
             <li>
               <time datetime="2025-09">2025.09</time>
               <p>
-                <span class="i18n-zh">参与伯克利 STAC 小车项目，学习 ROS 2 并参与小车系统集成。</span>
-                <span class="i18n-en">Joined the UC Berkeley STAC car project, studying ROS 2 and contributing to vehicle system integration.</span>
+                <span class="i18n-zh">参与<a href="https://stac.studentorg.berkeley.edu/" target="_blank" rel="noreferrer">伯克利 STAC</a> 小车项目，学习 ROS 2 并参与小车系统集成。</span>
+                <span class="i18n-en">Joined the <a href="https://stac.studentorg.berkeley.edu/" target="_blank" rel="noreferrer">UC Berkeley STAC</a> car project, studying ROS 2 and contributing to vehicle system integration.</span>
               </p>
             </li>
             <li>
@@ -367,6 +368,7 @@ layout: null
           </ul>
         </section>
 
+        {% if site.posts.size > 0 %}
         <section class="content-section" id="writing" aria-labelledby="writing-title">
           <div class="section-heading-row">
             <h2 id="writing-title">
@@ -408,6 +410,7 @@ layout: null
             {% endfor %}
           </div>
         </section>
+        {% endif %}
 
         <footer class="site-footer">
           <p>
