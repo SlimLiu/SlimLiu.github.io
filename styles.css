@@ -629,7 +629,7 @@ a {
   }
 
   .site-nav a[href="#news"],
-  .site-nav a[href="#experience"] {
+  .site-nav a[href="#education"] {
     display: none;
   }
 
