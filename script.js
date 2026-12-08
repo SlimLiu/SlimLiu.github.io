@@ -10,16 +10,18 @@
     zh: {
       title: "刘盎希",
       description:
-        "刘盎希，西安交通大学人工智能专业本科生，关注多智能体决策、具身智能、博弈论与计算机视觉。",
-      ogDescription: "一个不喜欢 AI 的 AI 专业学生。",
+        "刘盎希，西安交通大学人工智能专业本科生、人工智能与机器人研究所（IAIR）2027 级拟录取学术型硕士，关注多智能体决策、具身智能、博弈论与计算机视觉。",
+      ogDescription:
+        "西安交通大学人工智能专业本科生，拟赴人机所（IAIR）张雪涛教授课题组攻读学术型硕士。",
       locale: "zh_CN",
       label: "Switch to English",
     },
     en: {
       title: "Angxi Liu",
       description:
-        "Angxi Liu is an AI undergraduate at Xi’an Jiaotong University, interested in computer vision, sports, and literature.",
-      ogDescription: "I’m an AI major who doesn’t like AI.",
+        "Angxi Liu is an AI undergraduate and incoming academic M.S. student at the Institute of Artificial Intelligence and Robotics (IAIR), Xi’an Jiaotong University, focusing on multi-agent decision-making, embodied intelligence, game theory, and computer vision.",
+      ogDescription:
+        "AI Undergraduate & Incoming Academic M.S. Student at IAIR, Xi’an Jiaotong University.",
       locale: "en_US",
       label: "切换到中文",
     },

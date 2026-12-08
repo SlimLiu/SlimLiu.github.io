@@ -192,7 +192,7 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 48%;
+  object-position: center center;
 }
 
 .profile-identity h1 {
@@ -220,20 +220,28 @@ a {
 
 .profile-links {
   display: grid;
-  gap: 0.5rem;
+  gap: 0.62rem;
   margin: 1.25rem 0 0;
-  padding: 1.1rem 0 0;
+  padding: 1.15rem 0 0;
   border-top: 1px solid var(--line);
   list-style: none;
 }
 
 .profile-links li {
   display: grid;
-  grid-template-columns: 1rem minmax(0, 1fr);
-  gap: 0.5rem;
-  align-items: baseline;
+  grid-template-columns: 1.15rem minmax(0, 1fr);
+  gap: 0.58rem;
+  align-items: center;
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: 0.84rem;
+}
+
+.profile-links .social-link-item {
+  align-items: start;
+}
+
+.profile-links .social-link-item .detail-mark {
+  margin-top: 0.16rem;
 }
 
 .profile-links a {
@@ -248,7 +256,7 @@ a {
 
 .profile-link-content {
   display: grid;
-  gap: 0.05rem;
+  gap: 0.08rem;
   min-width: 0;
 }
 
@@ -260,9 +268,24 @@ a {
 }
 
 .detail-mark {
-  color: var(--faint);
-  font-size: 0.65rem;
-  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  color: var(--muted);
+  transition: color 0.15s ease;
+}
+
+.detail-mark svg {
+  display: block;
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.profile-links li:has(a:hover) .detail-mark {
+  color: var(--link);
 }
 
 .profile-content {
